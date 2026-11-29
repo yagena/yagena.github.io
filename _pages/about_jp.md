@@ -41,6 +41,7 @@ author_profile: true
 * 12月8日（火）にテレビ東京「[ワールドビジネスサテライト](https://www.tv-tokyo.co.jp/wbs/)」にコメンテーターとして出演します。
 * 12月8日（火）にTBS「[Nスタ](https://www.tbs.co.jp/n-st/)」にコメンテーターとして出演します。
 * 12月1日（火）に関西テレビ「[newsランナー](https://www.ktv.jp/runner/)」にコメンテーターとして出演します。
+* 11月27日（金）にSSRNにて、「[Lower Fees, Same Prices: The Economics of App Store Commissions](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7757618)」と題する論考を公開しました。
 * 11月27日（金）に[エンジン01文化戦略会議](https://www.enjin01.org/)の幹事会に参加します。
 * 11月27日（金）発売の『[プレジデント 12/18号](https://presidentstore.jp/category/MAGAZINE01/012624.html)』に西田亮介さんとの対談記事【日本ってどうなんですか会議 】（第27回）が掲載されます。テーマは「食料品の消費税『1％』で値段は下がるのか…公明党・新代表が説く『10兆円』の別の使い道」です。
 * 11月26日（木）にPIVOTにて富士フィルム社による提供動画[【写真フィルムと半導体は原理が同じ】](https://www.youtube.com/watch?v=JEAw8QJqsgc)が公開されました。
