@@ -42,6 +42,7 @@ author_profile: true
 * 12月8日（火）にTBS「[Nスタ](https://www.tbs.co.jp/n-st/)」にコメンテーターとして出演します。
 * 12月1日（火）に関西テレビ「[newsランナー](https://www.ktv.jp/runner/)」にコメンテーターとして出演します。
 * 11月27日（金）に[エンジン01文化戦略会議](https://www.enjin01.org/)の幹事会に参加します。
+* 11月26日（木）にPIVOTにて富士フィルム社による提供動画[【写真フィルムと半導体は原理が同じ】](https://www.youtube.com/watch?v=JEAw8QJqsgc)が公開されました。
 * 11月26日（木）にYouTubeにてプレジデント公式チャンネル「西田亮介×安田洋祐 日本ってどうなんですか会議」『[【中室牧子】総長を選ぶ大学、任命する大臣](https://www.youtube.com/watch?v=KJqgprxZe6M)』が公開されました。
 * 11月25日（水）にYouTubeにてプレジデント公式チャンネル「西田亮介×安田洋祐 日本ってどうなんですか会議」『[【中室牧子】中学受験の進学先は偏差値が正義？](https://www.youtube.com/watch?v=kov9xnHnrsA)』が公開されました。
 * 11月25日（水）に[esse-sense](https://esse-sense.com/)役員会に顧問としてオンライン出席します。
@@ -339,6 +340,8 @@ author_profile: true
 * GRIPS Forum 【Dr. Noah SMITH】 Japan and the Global Economy, 2025年10月.  [YouTube](https://www.youtube.com/watch?v=5OezBgKY6zA)
 
 **プレジデント【西田亮介×安田洋祐 日本ってどうなんですか会議】**
+* 【中室牧子】総長を選ぶ大学、任命する大臣, 2026年11月26日.  [YouTube](https://www.youtube.com/watch?v=KJqgprxZe6M)
+* 【中室牧子】中学受験の進学先は偏差値が正義？, 2026年11月25日.  [YouTube](https://www.youtube.com/watch?v=kov9xnHnrsA)
 * 【岡本三成】なぜ会社の利益が給料に回らないのか, 2026年11月2日.  [YouTube](https://www.youtube.com/watch?v=b0i_sOREPHE) 
 * 【岡本三成】公明党は誰のための政党なのか, 2026年10月30日.  [YouTube](](https://www.youtube.com/watch?v=zOwtlR1ZmP4)) 
 * アベノミクスで本当に効いたのは何か, 2026年9月18日.  [YouTube](https://www.youtube.com/watch?v=5tDTfxfMtfw)
@@ -404,6 +407,7 @@ author_profile: true
 
 **その他の動画**
 
+* 写真フィルムと半導体は原理が同じ（富士フィルム社提供）, PIVOT, 2026年11月26日.  [YouTube](https://www.youtube.com/watch?v=JEAw8QJqsgc)
 * 【詰め込み式教育の価値が暴落】賢い親たちの結論, PIVOT, 2026年11月20日.  [PIVOT](https://pivotmedia.co.jp/movie/15264), [YouTube](https://www.youtube.com/watch?v=Sq3CfYudcOg)
 * BS11「報道ライブ インサイドOUT」, 2026年10月16日.  [YouTube](https://www.youtube.com/watch?v=tlAY40_QcdU)
 * 速報解説：ノーベル経済学賞2026, PIVOT, 2026年10月14日.  [YouTube](https://www.youtube.com/watch?v=J7uZDVVY3io)
