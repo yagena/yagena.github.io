@@ -24,7 +24,7 @@ author_profile: true
 * 主要研究業績一覧： [日本語](https://yagena.github.io/files/CV-Long_JP_20240531.pdf) ｜ [英語](https://yagena.github.io/files/CV_20240531.pdf),  履歴書： [日本語](https://yagena.github.io/files/CV-Short_JP_20240531.pdf) ｜ [ビジネス向け](https://docs.google.com/document/d/1q8xFEXXEj02RyQE9tY4rDwyEc1td0gCtSJA1ZEkoxUQ/edit?usp=sharing)，スライド：[Docswell](https://www.docswell.com/user/yagena) ｜ [slideshare](https://www.slideshare.net/YosukeYasuda1/presentations) 
 * 経済学者リスト -- 通称「安田リスト」：  [国内版](https://sites.google.com/site/economistsjapan/list2)｜[海外版](https://sites.google.com/site/economistsjapan/list) （更新を一時停止中）
 
-<span style="color: red; ">最終更新日：2026年11月21日</span>
+<span style="color: red; ">最終更新日：2026年11月29日</span>
 
 ------ 
 
@@ -41,6 +41,10 @@ author_profile: true
 * 12月8日（火）にテレビ東京「[ワールドビジネスサテライト](https://www.tv-tokyo.co.jp/wbs/)」にコメンテーターとして出演します。
 * 12月8日（火）にTBS「[Nスタ](https://www.tbs.co.jp/n-st/)」にコメンテーターとして出演します。
 * 12月1日（火）に関西テレビ「[newsランナー](https://www.ktv.jp/runner/)」にコメンテーターとして出演します。
+* 11月27日（金）に[エンジン01文化戦略会議](https://www.enjin01.org/)の幹事会に参加します。
+* 11月26日（木）にYouTubeにてプレジデント公式チャンネル「西田亮介×安田洋祐 日本ってどうなんですか会議」『[【中室牧子】総長を選ぶ大学、任命する大臣](https://www.youtube.com/watch?v=KJqgprxZe6M)』が公開されました。
+* 11月25日（水）にYouTubeにてプレジデント公式チャンネル「西田亮介×安田洋祐 日本ってどうなんですか会議」『[【中室牧子】中学受験の進学先は偏差値が正義？](https://www.youtube.com/watch?v=kov9xnHnrsA)』が公開されました。
+* 11月25日（水）に[esse-sense](https://esse-sense.com/)役員会に顧問としてオンライン出席します。
 * 11月20日（金）にPIVOTにてEDUCATION SKILL SET「[【詰め込み式教育の価値が暴落】賢い親たちの結論](https://pivotmedia.co.jp/movie/15264)」が公開されました。YouTube動画は[こちら](https://www.youtube.com/watch?v=Sq3CfYudcOg)です。
 * 11月20日（金）に内閣府「国家戦略特区ワーキンググループ」区域会議に委員としてオンライン出席します。
 * 11月19日（木）に総務省「電波有効利用委員会」（第16回）に委員としてオンライン出席します。
@@ -56,6 +60,7 @@ author_profile: true
 * 11月2日（月）にYouTubeにてプレジデント公式チャンネル「西田亮介×安田洋祐 日本ってどうなんですか会議」『[
 【岡本三成】なぜ会社の利益が給料に回らないのか](https://www.youtube.com/watch?v=b0i_sOREPHE)』が公開されました。
 * 10月30日（金）にYouTubeにてプレジデント公式チャンネル「西田亮介×安田洋祐 日本ってどうなんですか会議」『[【岡本三成】公明党は誰のための政党なのか](https://www.youtube.com/watch?v=zOwtlR1ZmP4)』が公開されました。
+* 10月28日（水）に[esse-sense](https://esse-sense.com/)役員会に顧問としてオンライン出席します。
 * 10月26日（月）に総務省「情報通信経済研究会」（第1回・オンライン開催）に委員として出席します。
 * 10月25日（日）の日本経済新聞（朝刊）に、私もパネリストとして参加している日経エコノミクスパネルに関する記事「[医療費の負担「支払い能力は資産も勘案を」54%　経済学者、反対論も](https://www.nikkei.com/article/DGXZQOCD223000S6A021C2000000/)」が掲載されました。
 * 10月23日（金）発売の『[プレジデント 11/13号](https://presidentstore.jp/category/MAGAZINE01/012622.html)』に西田亮介さんとの対談記事【日本ってどうなんですか会議 】（第26回）が掲載されます。テーマは「『円安ホクホク』の時代は終わったのか…米財務長官『リフレをやめろ』発言のウラ側」です。
