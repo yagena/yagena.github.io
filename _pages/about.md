@@ -37,6 +37,8 @@ Below is the link to the courses that I have taught. On each page, you can downl
   * Ministry of Finance, 2012 -- ??. 
 
 ## What's New?
+* **November 2026** -- I just uploaded the following new policy paper on mobile platform regulations.
+  * [Lower Fees, Same Prices: The Economics of App Store Commissions](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7757618)
 * **October 2025** -- I started working at the [National Graduate Institute for Policy Studies (GRIPS)](https://www.grips.ac.jp/en/) as a professor on October 1st.
 * **September 2025** -- I just uploaded the following new paper on market design with [Yuichiro Kamada](http://ykamada.com/) (UC Berkeley).
   * [Robust Exchange](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5500459)
@@ -85,4 +87,4 @@ Below is the link to the courses that I have taught. On each page, you can downl
 
 ------
 
-<span style="color: red; ">Last update: March 2026</span>
+<span style="color: red; ">Last update: November 2026</span>
