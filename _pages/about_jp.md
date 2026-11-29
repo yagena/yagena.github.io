@@ -42,6 +42,7 @@ author_profile: true
 * 12月8日（火）にTBS「[Nスタ](https://www.tbs.co.jp/n-st/)」にコメンテーターとして出演します。
 * 12月1日（火）に関西テレビ「[newsランナー](https://www.ktv.jp/runner/)」にコメンテーターとして出演します。
 * 11月27日（金）に[エンジン01文化戦略会議](https://www.enjin01.org/)の幹事会に参加します。
+* 11月27日（金）発売の『[プレジデント 12/18号](https://presidentstore.jp/category/MAGAZINE01/012624.html)』に西田亮介さんとの対談記事【日本ってどうなんですか会議 】（第27回）が掲載されます。テーマは「食料品の消費税『1％』で値段は下がるのか…公明党・新代表が説く『10兆円』の別の使い道」です。
 * 11月26日（木）にPIVOTにて富士フィルム社による提供動画[【写真フィルムと半導体は原理が同じ】](https://www.youtube.com/watch?v=JEAw8QJqsgc)が公開されました。
 * 11月26日（木）にYouTubeにてプレジデント公式チャンネル「西田亮介×安田洋祐 日本ってどうなんですか会議」『[【中室牧子】総長を選ぶ大学、任命する大臣](https://www.youtube.com/watch?v=KJqgprxZe6M)』が公開されました。
 * 11月25日（水）にYouTubeにてプレジデント公式チャンネル「西田亮介×安田洋祐 日本ってどうなんですか会議」『[【中室牧子】中学受験の進学先は偏差値が正義？](https://www.youtube.com/watch?v=kov9xnHnrsA)』が公開されました。
@@ -492,10 +493,15 @@ author_profile: true
   * この他のスライドも[Docswell](https://www.docswell.com/user/yagena)や[SlideShare](https://www.slideshare.net/YosukeYasuda1/presentations)にて公開しています。
 
 ### 講演会（2020年以降）
-* 立命館西園寺塾（東京）, 2026年6月. （予定） 
+* ピーチコーポレーション「Peach Kokorozasi School Plus」（大阪）, 2026年12月（予定）.
+* 金融財政事情研究会「金融経営塾」（東京）, 2026年11月. 
+* 九州・アジア経営塾（福岡）, 2026年7月.
+* 知のエグゼクティブサロン（東京）, 2026年6月. 
+* 立命館西園寺塾（東京）, 2026年6月. 
 * 「第2回日本危機管理医学会総会・学術集会」（名古屋）, 2026年2月.  [Web](https://jscmm2026.gakkai.me/)
 * エッセンス「パトロン向け特別講義」（東京・政策研究大学院大学）, 2026年1月.  [Web](https://esse-sense.com/researchers/51/course/15)
 * ピーチコーポレーション「Peach Kokorozasi School Plus」（大阪）, 2025年12月.
+* 金融財政事情研究会「金融経営塾」（東京）, 2025年11月. 
 * 九州・アジア経営塾（福岡）, 2025年10月.
 * 宇野常寛・主宰「PLANETS SCHOOL」（オンライン）, 2025年10月.  [Web](https://community.camp-fire.jp/projects/65828/activities/746716) 
 * 関西情報センター「先端技術・ビジネス動向研究会」（大阪）, 2025年10月.
