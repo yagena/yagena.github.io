@@ -42,20 +42,9 @@ author_profile: true
 * 12月8日（火）にTBS「[Nスタ](https://www.tbs.co.jp/n-st/)」にコメンテーターとして出演します。
 * 12月6日（日）に関西学院大学にて開催される「[行動経済学会 第20回大会](https://www.abef.jp/conf2026/)」に討論者として参加します。
 * 12月5日（土）に名古屋大学にて開催される「[The 17th East Asia Theory Conference](https://sites.google.com/view/eatc2026nagoya/home)」に参加します。
+* 12月4日（金）に、もうすぐ施行から1年を迎える「スマホ法」に関する経済学／競争政策の視点による論考を、GRIPSのディスカッション・ペーパーとして公開しました。無料でアクセスできますので、ご関心のある方はぜひ眺めてみてください！
+  * 手数料が下がっても、なぜアプリは安くならないのか？ ～「水準」ではなく「形式」から考えるスマホ法～（[日本語](https://grips.repo.nii.ac.jp/records/2000334), [英語](https://grips.repo.nii.ac.jp/records/2000335)）
 * 12月1日（火）に関西テレビ「[newsランナー](https://www.ktv.jp/runner/)」にコメンテーターとして出演します。
-* 11月30日（月）に内閣府「国家戦略特区ワーキンググループ」ヒアリングに委員としてオンライン出席します。
-* 11月27日（金）にSSRNにて、「[Lower Fees, Same Prices: The Economics of App Store Commissions](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7757618)」と題する論考を公開しました。
-* 11月27日（金）に[エンジン01文化戦略会議](https://www.enjin01.org/)の幹事会に参加します。
-* 11月27日（金）発売の『[プレジデント 12/18号](https://presidentstore.jp/category/MAGAZINE01/012624.html)』に西田亮介さんとの対談記事【日本ってどうなんですか会議 】（第27回）が掲載されます。テーマは「食料品の消費税『1％』で値段は下がるのか…公明党・新代表が説く『10兆円』の別の使い道」です。
-* 11月26日（木）にPIVOTにて富士フィルム社による提供動画[【写真フィルムと半導体は原理が同じ】](https://www.youtube.com/watch?v=JEAw8QJqsgc)が公開されました。
-* 11月26日（木）にYouTubeにてプレジデント公式チャンネル「西田亮介×安田洋祐 日本ってどうなんですか会議」『[【中室牧子】総長を選ぶ大学、任命する大臣](https://www.youtube.com/watch?v=KJqgprxZe6M)』が公開されました。
-* 11月25日（水）にYouTubeにてプレジデント公式チャンネル「西田亮介×安田洋祐 日本ってどうなんですか会議」『[【中室牧子】中学受験の進学先は偏差値が正義？](https://www.youtube.com/watch?v=kov9xnHnrsA)』が公開されました。
-* 11月25日（水）に[esse-sense](https://esse-sense.com/)役員会に顧問としてオンライン出席します。
-* 11月20日（金）にPIVOTにてEDUCATION SKILL SET「[【詰め込み式教育の価値が暴落】賢い親たちの結論](https://pivotmedia.co.jp/movie/15264)」が公開されました。YouTube動画は[こちら](https://www.youtube.com/watch?v=Sq3CfYudcOg)です。
-* 11月20日（金）に内閣府「国家戦略特区ワーキンググループ」区域会議に委員としてオンライン出席します。
-* 11月19日（木）に総務省「電波有効利用委員会」（第16回）に委員としてオンライン出席します。
-* 11月18日（水）にGRIPSランチタイムセミナー（[11月開催分](https://www.grips.ac.jp/en/seminars/20261102-00628/)）にオーガナイザー兼モデレーターとして参加します。
-* 11月17日（火）に関西テレビ「[newsランナー](https://www.ktv.jp/runner/)」にコメンテーターとして出演します。
 
  <!-- * 3月24日（火）にYouTubeにてプレジデント公式チャンネル「西田亮介×安田洋祐 日本ってどうなんですか会議」【[中学受験の過熱は止められるのか](https://www.youtube.com/watch?v=aKQyAEPD3Cs)】が公開されました。 -->
  <!-- * 3月27日（金）発売の『[プレジデント 4/17号](https://presidentstore.jp/item/012608.html)』に西田亮介さんとの対談記事【日本ってどうなんですか会議 】（第19回）が掲載されます。テーマは「玉木雄一郎「消費税減税はやるべきでない」 低所得層にも届く「もっと確実な方法」とは」です。 -->
