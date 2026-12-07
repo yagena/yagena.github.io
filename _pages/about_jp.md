@@ -24,7 +24,7 @@ author_profile: true
 * 主要研究業績一覧： [日本語](https://yagena.github.io/files/CV-Long_JP_20240531.pdf) ｜ [英語](https://yagena.github.io/files/CV_20240531.pdf),  履歴書： [日本語](https://yagena.github.io/files/CV-Short_JP_20240531.pdf) ｜ [ビジネス向け](https://docs.google.com/document/d/1q8xFEXXEj02RyQE9tY4rDwyEc1td0gCtSJA1ZEkoxUQ/edit?usp=sharing)，スライド：[Docswell](https://www.docswell.com/user/yagena) ｜ [slideshare](https://www.slideshare.net/YosukeYasuda1/presentations) 
 * 経済学者リスト -- 通称「安田リスト」：  [国内版](https://sites.google.com/site/economistsjapan/list2)｜[海外版](https://sites.google.com/site/economistsjapan/list) （更新を一時停止中）
 
-<span style="color: red; ">最終更新日：2026年11月30日</span>
+<span style="color: red; ">最終更新日：2026年12月7日</span>
 
 ------ 
 
@@ -62,6 +62,8 @@ author_profile: true
 
 ### 重要なお知らせ 
 
+* 2026/12 --- 12月18日に施行から1年を迎えるスマホ法に関する論考を、私の所属大学であるGRIPSのディスカッション・ペーパーとして公開しました。
+  * 手数料が下がっても、なぜアプリは安くならないのか？ ～「水準」ではなく「形式」から考えるスマホ法～（[日本語](https://grips.repo.nii.ac.jp/records/2000334), [英語](https://grips.repo.nii.ac.jp/records/2000335)）
 * 2026/5 --- NERAエコノミックコンサルティングが5月13日に開催した「スマホ新法施行後に見えてきた変化と課題――競争促進と利用者保護・イノベーションへの影響」と題する勉強会に講師として登壇しました。その様子がいくつかの記事として公開されています。
   * 松村太郎, [【#アップルノート】 関心がなさ過ぎて無風のスマホ新法――「Appleを振り回したかった法律」は何を変えたのか](https://applenote.me/n/n77f34ba4b2cd), note, 5月27日公開. 
   * 村上タクタ, ["スマホ新法"は本当に必要だったのか？ 施行から5ヵ月で広がった選択肢と消えない消費者メリットへの疑問](https://toyokeizai.net/articles/-/944898?display=b), 東洋経済オンライン, 5月20日公開. 
