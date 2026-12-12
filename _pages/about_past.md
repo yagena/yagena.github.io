@@ -8,7 +8,7 @@ author_profile: true
 
 {% include base_path %}
 
-<span style="color: red; ">最終更新日：2026年12月7日</span>
+<span style="color: red; ">最終更新日：2026年12月12日</span>
 
 **過去の重要なお知らせ**は[こちら](https://yagena.github.io/past_important/)です。
  
@@ -48,6 +48,7 @@ author_profile: true
 * 10月16日（金）にBS11「[報道ライブ インサイドOUT](https://www.bs11.jp/news/houdou-live-insideout/)」にコメンテーターとして出演します。
   * オンエア動画が[YouTube](https://www.youtube.com/watch?v=tlAY40_QcdU)にて公開されました。
 * 10月14日（水）にPIVOTにて[【速報解説：ノーベル経済学賞2026】](https://www.youtube.com/watch?v=J7uZDVVY3io)が公開されました。
+* 10月8日（木）に慶應義塾大学で開催された「科学的プライシング研究会」（第1回・エコノミクスデザイン主催）に講師として登壇しました。
 * 10月8日（木）にacademistさんのnote記事【[人文知で社会は変わるのか？⑦](https://note.com/academist/n/ne97f3802e947)】が公開されました。
   * 7月9日に公開された[YouTube](https://www.youtube.com/watch?v=uOCCe9yjMlI)動画の内容をベースとしております。合わせてご参照ください。
 * 10月6日（火）に関西テレビ「[newsランナー](https://www.ktv.jp/runner/)」にコメンテーターとして出演します。
