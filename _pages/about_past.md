@@ -14,6 +14,14 @@ author_profile: true
  
 ------ 
 ### 2026年
+* 12月9日（水）に[Peach Kokorozasi School Plus](https://www.peach-corporation.co.jp/peach-kokorozasi-school-plus/)に講師として登壇します。
+* 12月8日（火）にテレビ東京「[ワールドビジネスサテライト](https://www.tv-tokyo.co.jp/wbs/)」にコメンテーターとして出演します。
+* 12月8日（火）にTBS「[Nスタ](https://www.tbs.co.jp/n-st/)」にコメンテーターとして出演します。
+* 12月6日（日）に関西学院大学にて開催される「[行動経済学会 第20回大会](https://www.abef.jp/conf2026/)」に討論者として参加します。
+* 12月5日（土）に名古屋大学にて開催される「[The 17th East Asia Theory Conference](https://sites.google.com/view/eatc2026nagoya/home)」に参加します。
+* 12月4日（金）に、もうすぐ施行から1年を迎える「スマホ法」に関する経済学／競争政策の視点による論考を、GRIPSのディスカッション・ペーパーとして公開しました。無料でアクセスできますので、ご関心のある方はぜひ眺めてみてください！
+  * 手数料が下がっても、なぜアプリは安くならないのか？ ～「水準」ではなく「形式」から考えるスマホ法～（[日本語](https://grips.repo.nii.ac.jp/records/2000334), [英語](https://grips.repo.nii.ac.jp/records/2000335)）
+* 12月1日（火）に関西テレビ「[newsランナー](https://www.ktv.jp/runner/)」にコメンテーターとして出演します。
 * 11月30日（月）に内閣府「国家戦略特区ワーキンググループ」ヒアリングに委員としてオンライン出席します。
 * 11月27日（金）にSSRNにて、「[Lower Fees, Same Prices: The Economics of App Store Commissions](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7757618)」と題する論考を公開しました。
 * 11月27日（金）に[エンジン01文化戦略会議](https://www.enjin01.org/)の幹事会に参加します。
