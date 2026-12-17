@@ -36,8 +36,10 @@ author_profile: true
 <!-- * 1月15日（金）にBS11「[報道ライブ インサイドOUT](https://www.bs11.jp/news/houdou-live-insideout/)」にコメンテーターとして出演します。
  -->
 
+* 1月28日（木）にTBS「[Nスタ](https://www.tbs.co.jp/n-st/)」にコメンテーターとして出演します。
 * 1月19日（火）に関西テレビ「[newsランナー](https://www.ktv.jp/runner/)」にコメンテーターとして出演します。
 * 1月12日（火）にテレビ東京「[ワールドビジネスサテライト](https://www.tv-tokyo.co.jp/wbs/)」にコメンテーターとして出演します。
+* 1月6日（水）にTBS「[Nスタ](https://www.tbs.co.jp/n-st/)」にコメンテーターとして出演します。
 * 1月5日（火）に関西テレビ「[newsランナー](https://www.ktv.jp/runner/)」にコメンテーターとして出演します。
 * 12月23日（水）にGRIPSランチタイムセミナー（[12月開催分](https://www.grips.ac.jp/jp/seminars/20261126-00643/)）にオーガナイザー兼モデレーターとして参加します。
 * 12月16日（水）に内閣府「国家戦略特区ワーキンググループ」定例会議に委員としてオンライン出席します。
