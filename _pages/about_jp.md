@@ -38,6 +38,7 @@ author_profile: true
 
 * 1月28日（木）にTBS「[Nスタ](https://www.tbs.co.jp/n-st/)」にコメンテーターとして出演します。
 * 1月19日（火）に関西テレビ「[newsランナー](https://www.ktv.jp/runner/)」にコメンテーターとして出演します。
+* 1月15日（金）にBS11「[報道ライブ インサイドOUT](https://www.bs11.jp/news/houdou-live-insideout/)」にコメンテーターとして出演します。
 * 1月12日（火）にテレビ東京「[ワールドビジネスサテライト](https://www.tv-tokyo.co.jp/wbs/)」にコメンテーターとして出演します。
 * 1月6日（水）にTBS「[Nスタ](https://www.tbs.co.jp/n-st/)」にコメンテーターとして出演します。
 * 1月5日（火）に関西テレビ「[newsランナー](https://www.ktv.jp/runner/)」にコメンテーターとして出演します。
@@ -47,14 +48,6 @@ author_profile: true
 * 12月10日（木）の日本経済新聞（朝刊）に、私もパネリストとして参加している日経エコノミクスパネルに関する記事「[食品価格「消費減税分下がらず」68%　経済学者、効果を疑問視](https://www.nikkei.com/article/DGXZQOCD0799U0X01C26A2000000/)」が掲載されました。
 * 12月10日（木）の日本経済新聞（朝刊）に、私もパネリストとして参加している日経エコノミクスパネルに関する記事「[所得連動給付の対象「不適切」60%　経済学者、支援絞り込み求める](https://www.nikkei.com/article/DGXZQOCD0799U0X01C26A2000000/)」が掲載されました。
 * 12月10日（木）に慶應義塾大学で開催された「科学的プライシング研究会」（第2回・エコノミクスデザイン主催）に講師として登壇します。
-* 12月9日（水）に[Peach Kokorozasi School Plus](https://www.peach-corporation.co.jp/peach-kokorozasi-school-plus/)に講師として登壇します。
-* 12月8日（火）にテレビ東京「[ワールドビジネスサテライト](https://www.tv-tokyo.co.jp/wbs/)」にコメンテーターとして出演します。
-* 12月8日（火）にTBS「[Nスタ](https://www.tbs.co.jp/n-st/)」にコメンテーターとして出演します。
-* 12月6日（日）に関西学院大学にて開催される「[行動経済学会 第20回大会](https://www.abef.jp/conf2026/)」に討論者として参加します。
-* 12月5日（土）に名古屋大学にて開催される「[The 17th East Asia Theory Conference](https://sites.google.com/view/eatc2026nagoya/home)」に参加します。
-* 12月4日（金）に、もうすぐ施行から1年を迎える「スマホ法」に関する経済学／競争政策の視点による論考を、GRIPSのディスカッション・ペーパーとして公開しました。無料でアクセスできますので、ご関心のある方はぜひ眺めてみてください！
-  * 手数料が下がっても、なぜアプリは安くならないのか？ ～「水準」ではなく「形式」から考えるスマホ法～（[日本語](https://grips.repo.nii.ac.jp/records/2000334), [英語](https://grips.repo.nii.ac.jp/records/2000335)）
-* 12月1日（火）に関西テレビ「[newsランナー](https://www.ktv.jp/runner/)」にコメンテーターとして出演します。
 
  <!-- * 3月24日（火）にYouTubeにてプレジデント公式チャンネル「西田亮介×安田洋祐 日本ってどうなんですか会議」【[中学受験の過熱は止められるのか](https://www.youtube.com/watch?v=aKQyAEPD3Cs)】が公開されました。 -->
  <!-- * 3月27日（金）発売の『[プレジデント 4/17号](https://presidentstore.jp/item/012608.html)』に西田亮介さんとの対談記事【日本ってどうなんですか会議 】（第19回）が掲載されます。テーマは「玉木雄一郎「消費税減税はやるべきでない」 低所得層にも届く「もっと確実な方法」とは」です。 -->
