@@ -24,7 +24,7 @@ author_profile: true
 * 主要研究業績一覧： [日本語](https://yagena.github.io/files/CV-Long_JP_20240531.pdf) ｜ [英語](https://yagena.github.io/files/CV_20240531.pdf),  履歴書： [日本語](https://yagena.github.io/files/CV-Short_JP_20240531.pdf) ｜ [ビジネス向け](https://docs.google.com/document/d/1q8xFEXXEj02RyQE9tY4rDwyEc1td0gCtSJA1ZEkoxUQ/edit?usp=sharing)，スライド：[Docswell](https://www.docswell.com/user/yagena) ｜ [slideshare](https://www.slideshare.net/YosukeYasuda1/presentations) 
 * 経済学者リスト -- 通称「安田リスト」：  [国内版](https://sites.google.com/site/economistsjapan/list2)｜[海外版](https://sites.google.com/site/economistsjapan/list) （更新を一時停止中）
 
-<span style="color: red; ">最終更新日：2026年12月16日</span>
+<span style="color: red; ">最終更新日：2026年12月17日</span>
 
 ------ 
 
@@ -42,6 +42,8 @@ author_profile: true
 * 12月23日（水）にGRIPSランチタイムセミナー（[12月開催分](https://www.grips.ac.jp/jp/seminars/20261126-00643/)）にオーガナイザー兼モデレーターとして参加します。
 * 12月16日（水）に内閣府「国家戦略特区ワーキンググループ」定例会議に委員としてオンライン出席します。
 * 12月15日（火）に関西テレビ「[newsランナー](https://www.ktv.jp/runner/)」にコメンテーターとして出演します。
+* 12月10日（木）の日本経済新聞（朝刊）に、私もパネリストとして参加している日経エコノミクスパネルに関する記事「[食品価格「消費減税分下がらず」68%　経済学者、効果を疑問視](https://www.nikkei.com/article/DGXZQOCD0799U0X01C26A2000000/)」が掲載されました。
+* 12月10日（木）の日本経済新聞（朝刊）に、私もパネリストとして参加している日経エコノミクスパネルに関する記事「[所得連動給付の対象「不適切」60%　経済学者、支援絞り込み求める](https://www.nikkei.com/article/DGXZQOCD0799U0X01C26A2000000/)」が掲載されました。
 * 12月10日（木）に慶應義塾大学で開催された「科学的プライシング研究会」（第2回・エコノミクスデザイン主催）に講師として登壇します。
 * 12月9日（水）に[Peach Kokorozasi School Plus](https://www.peach-corporation.co.jp/peach-kokorozasi-school-plus/)に講師として登壇します。
 * 12月8日（火）にテレビ東京「[ワールドビジネスサテライト](https://www.tv-tokyo.co.jp/wbs/)」にコメンテーターとして出演します。
@@ -481,7 +483,7 @@ author_profile: true
   * この他のスライドも[Docswell](https://www.docswell.com/user/yagena)や[SlideShare](https://www.slideshare.net/YosukeYasuda1/presentations)にて公開しています。
 
 ### 講演会（2020年以降）
-* ピーチコーポレーション「Peach Kokorozasi School Plus」（大阪）, 2026年12月（予定）.
+* ピーチコーポレーション「Peach Kokorozasi School Plus」（大阪）, 2026年12月.
 * 金融財政事情研究会「金融経営塾」（東京）, 2026年11月. 
 * 九州・アジア経営塾（福岡）, 2026年7月.
 * 知のエグゼクティブサロン（東京）, 2026年6月. 
