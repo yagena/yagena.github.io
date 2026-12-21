@@ -24,7 +24,7 @@ author_profile: true
 * 主要研究業績一覧： [日本語](https://yagena.github.io/files/CV-Long_JP_20240531.pdf) ｜ [英語](https://yagena.github.io/files/CV_20240531.pdf),  履歴書： [日本語](https://yagena.github.io/files/CV-Short_JP_20240531.pdf) ｜ [ビジネス向け](https://docs.google.com/document/d/1q8xFEXXEj02RyQE9tY4rDwyEc1td0gCtSJA1ZEkoxUQ/edit?usp=sharing)，スライド：[Docswell](https://www.docswell.com/user/yagena) ｜ [slideshare](https://www.slideshare.net/YosukeYasuda1/presentations) 
 * 経済学者リスト -- 通称「安田リスト」：  [国内版](https://sites.google.com/site/economistsjapan/list2)｜[海外版](https://sites.google.com/site/economistsjapan/list) （更新を一時停止中）
 
-<span style="color: red; ">最終更新日：2026年12月17日</span>
+<span style="color: red; ">最終更新日：2026年12月21日</span>
 
 ------ 
 
@@ -44,6 +44,9 @@ author_profile: true
 * 1月5日（火）に関西テレビ「[newsランナー](https://www.ktv.jp/runner/)」にコメンテーターとして出演します。
 * 12月23日（水）にGRIPSランチタイムセミナー（[12月開催分](https://www.grips.ac.jp/jp/seminars/20261126-00643/)）にオーガナイザー兼モデレーターとして参加します。
 * 12月22日（火）に総務省「電波有効利用委員会」（第17回）に委員としてオンライン出席します。
+* 12月21日（月）に日経デジタルガバナンスにて「[スマホ新法1年　手数料引き下げでアプリは安くなるか](https://www.nikkei.com/prime/digital-governance/article/DGXZQOUC162G30W6A211C2000000)」が公開されました。
+* 12月19日（土）にYouTubeにてプレジデント公式チャンネル「西田亮介×安田洋祐 日本ってどうなんですか会議」【[元外相が語る、経済力で追い抜かれた側の「屈折した感情」](https://www.youtube.com/watch?v=gdRQG8nfba8)】が公開されました。
+* 12月18日（金）にYouTubeにてプレジデント公式チャンネル「西田亮介×安田洋祐 日本ってどうなんですか会議」【[食料品の消費税が8％から1％に。店頭でもその分、安くなるのか](https://www.youtube.com/watch?v=xu7wC6CZAUw)】が公開されました。
 * 12月16日（水）に内閣府「国家戦略特区ワーキンググループ」定例会議に委員としてオンライン出席します。
 * 12月15日（火）に関西テレビ「[newsランナー](https://www.ktv.jp/runner/)」にコメンテーターとして出演します。
 * 12月10日（木）の日本経済新聞（朝刊）に、私もパネリストとして参加している日経エコノミクスパネルに関する記事「[食品価格「消費減税分下がらず」68%　経済学者、効果を疑問視](https://www.nikkei.com/article/DGXZQOCD0799U0X01C26A2000000/)」が掲載されました。
@@ -327,6 +330,8 @@ author_profile: true
 * GRIPS Forum 【Dr. Noah SMITH】 Japan and the Global Economy, 2025年10月.  [YouTube](https://www.youtube.com/watch?v=5OezBgKY6zA)
 
 **プレジデント【西田亮介×安田洋祐 日本ってどうなんですか会議】**
+* 【林芳正】元外相が語る、経済力で追い抜かれた側の「屈折した感情」, 2026年12月19日.  [YouTube](https://www.youtube.com/watch?v=gdRQG8nfba8)
+* 【林芳正】食料品の消費税が8％から1％に。店頭でもその分、安くなるのか, 2026年12月18日.  [YouTube](https://www.youtube.com/watch?v=xu7wC6CZAUw)
 * 【中室牧子】総長を選ぶ大学、任命する大臣, 2026年11月26日.  [YouTube](https://www.youtube.com/watch?v=KJqgprxZe6M)
 * 【中室牧子】中学受験の進学先は偏差値が正義？, 2026年11月25日.  [YouTube](https://www.youtube.com/watch?v=kov9xnHnrsA)
 * 【岡本三成】なぜ会社の利益が給料に回らないのか, 2026年11月2日.  [YouTube](https://www.youtube.com/watch?v=b0i_sOREPHE) 
