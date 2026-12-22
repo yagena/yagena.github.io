@@ -24,7 +24,7 @@ author_profile: true
 * 主要研究業績一覧： [日本語](https://yagena.github.io/files/CV-Long_JP_20240531.pdf) ｜ [英語](https://yagena.github.io/files/CV_20240531.pdf),  履歴書： [日本語](https://yagena.github.io/files/CV-Short_JP_20240531.pdf) ｜ [ビジネス向け](https://docs.google.com/document/d/1q8xFEXXEj02RyQE9tY4rDwyEc1td0gCtSJA1ZEkoxUQ/edit?usp=sharing)，スライド：[Docswell](https://www.docswell.com/user/yagena) ｜ [slideshare](https://www.slideshare.net/YosukeYasuda1/presentations) 
 * 経済学者リスト -- 通称「安田リスト」：  [国内版](https://sites.google.com/site/economistsjapan/list2)｜[海外版](https://sites.google.com/site/economistsjapan/list) （更新を一時停止中）
 
-<span style="color: red; ">最終更新日：2026年12月21日</span>
+<span style="color: red; ">最終更新日：2026年12月22日</span>
 
 ------ 
 
@@ -44,6 +44,7 @@ author_profile: true
 * 1月5日（火）に関西テレビ「[newsランナー](https://www.ktv.jp/runner/)」にコメンテーターとして出演します。
 * 12月23日（水）にGRIPSランチタイムセミナー（[12月開催分](https://www.grips.ac.jp/jp/seminars/20261126-00643/)）にオーガナイザー兼モデレーターとして参加します。
 * 12月22日（火）に総務省「電波有効利用委員会」（第17回）に委員としてオンライン出席します。
+* 12月22日（火）に日経デジタルガバナンスにて「[経済学で読むスマホ新法　手数料「定率」が合理的な理由](https://www.nikkei.com/prime/digital-governance/article/DGXZQOUC167740W6A211C2000000)」が公開されました。
 * 12月21日（月）に日経デジタルガバナンスにて「[スマホ新法1年　手数料引き下げでアプリは安くなるか](https://www.nikkei.com/prime/digital-governance/article/DGXZQOUC162G30W6A211C2000000)」が公開されました。
 * 12月19日（土）にYouTubeにてプレジデント公式チャンネル「西田亮介×安田洋祐 日本ってどうなんですか会議」【[元外相が語る、経済力で追い抜かれた側の「屈折した感情」](https://www.youtube.com/watch?v=gdRQG8nfba8)】が公開されました。
 * 12月18日（金）にYouTubeにてプレジデント公式チャンネル「西田亮介×安田洋祐 日本ってどうなんですか会議」【[食料品の消費税が8％から1％に。店頭でもその分、安くなるのか](https://www.youtube.com/watch?v=xu7wC6CZAUw)】が公開されました。
