@@ -8,12 +8,17 @@ author_profile: true
 
 {% include base_path %}
 
-<span style="color: red; ">最終更新日：2026年12月12日</span>
+<span style="color: red; ">最終更新日：2026年12月28日</span>
 
 **過去の重要なお知らせ**は[こちら](https://yagena.github.io/past_important/)です。
  
 ------ 
 ### 2026年
+* 12月16日（水）に内閣府「国家戦略特区ワーキンググループ」定例会議に委員としてオンライン出席します。
+* 12月15日（火）に関西テレビ「[newsランナー](https://www.ktv.jp/runner/)」にコメンテーターとして出演します。
+* 12月10日（木）の日本経済新聞（朝刊）に、私もパネリストとして参加している日経エコノミクスパネルに関する記事「[食品価格「消費減税分下がらず」68%　経済学者、効果を疑問視](https://www.nikkei.com/article/DGXZQOCD0799U0X01C26A2000000/)」が掲載されました。
+* 12月10日（木）の日本経済新聞（朝刊）に、私もパネリストとして参加している日経エコノミクスパネルに関する記事「[所得連動給付の対象「不適切」60%　経済学者、支援絞り込み求める](https://www.nikkei.com/article/DGXZQOCD0799U0X01C26A2000000/)」が掲載されました。
+* 12月10日（木）に慶應義塾大学で開催された「科学的プライシング研究会」（第2回・エコノミクスデザイン主催）に講師として登壇します。
 * 12月9日（水）に[Peach Kokorozasi School Plus](https://www.peach-corporation.co.jp/peach-kokorozasi-school-plus/)に講師として登壇します。
 * 12月8日（火）にテレビ東京「[ワールドビジネスサテライト](https://www.tv-tokyo.co.jp/wbs/)」にコメンテーターとして出演します。
 * 12月8日（火）にTBS「[Nスタ](https://www.tbs.co.jp/n-st/)」にコメンテーターとして出演します。
