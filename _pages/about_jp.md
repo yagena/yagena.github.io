@@ -62,10 +62,6 @@ author_profile: true
 * 2026/12 --- 12月18日に施行から1年を迎えるスマホ法に関する論考を、私の所属大学であるGRIPSのディスカッション・ペーパーとして公開しました。また、同論考の英文バージョンをSSRNにて公開しました。
   * [手数料が下がっても、なぜアプリは安くならないのか？ ～「水準」ではなく「形式」から考えるスマホ法～](https://grips.repo.nii.ac.jp/records/2000334)
   * [Lower Fees, Same Prices: The Economics of App Store Commissions](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7757618)
-* 2026/5 --- NERAエコノミックコンサルティングが5月13日に開催した「スマホ新法施行後に見えてきた変化と課題――競争促進と利用者保護・イノベーションへの影響」と題する勉強会に講師として登壇しました。その様子がいくつかの記事として公開されています。
-  * 松村太郎, [【#アップルノート】 関心がなさ過ぎて無風のスマホ新法――「Appleを振り回したかった法律」は何を変えたのか](https://applenote.me/n/n77f34ba4b2cd), note, 5月27日公開. 
-  * 村上タクタ, ["スマホ新法"は本当に必要だったのか？ 施行から5ヵ月で広がった選択肢と消えない消費者メリットへの疑問](https://toyokeizai.net/articles/-/944898?display=b), 東洋経済オンライン, 5月20日公開. 
-  * g.O.R.i, [スマホ新法、施行5カ月で「仕事してる？」——専門家に聞いてきた](https://gori.me/apple/apple-news/166335), ゴリミー, 5月22日更新.  
 
 ### 過去のお知らせは[こちら](https://yagena.github.io/past/)をご覧ください。
 
