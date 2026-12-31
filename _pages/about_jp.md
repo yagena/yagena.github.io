@@ -24,7 +24,7 @@ author_profile: true
 * 主要研究業績一覧： [日本語](https://yagena.github.io/files/CV-Long_JP_20240531.pdf) ｜ [英語](https://yagena.github.io/files/CV_20240531.pdf),  履歴書： [日本語](https://yagena.github.io/files/CV-Short_JP_20240531.pdf) ｜ [ビジネス向け](https://docs.google.com/document/d/1q8xFEXXEj02RyQE9tY4rDwyEc1td0gCtSJA1ZEkoxUQ/edit?usp=sharing)，スライド：[Docswell](https://www.docswell.com/user/yagena) ｜ [slideshare](https://www.slideshare.net/YosukeYasuda1/presentations) 
 * 経済学者リスト -- 通称「安田リスト」：  [国内版](https://sites.google.com/site/economistsjapan/list2)｜[海外版](https://sites.google.com/site/economistsjapan/list) （更新を一時停止中）
 
-<span style="color: red; ">最終更新日：2026年12月28日</span>
+<span style="color: red; ">最終更新日：2026年12月30日</span>
 
 ------ 
 
@@ -42,7 +42,8 @@ author_profile: true
 * 1月12日（火）にテレビ東京「[ワールドビジネスサテライト](https://www.tv-tokyo.co.jp/wbs/)」にコメンテーターとして出演します。
 * 1月6日（水）にTBS「[Nスタ](https://www.tbs.co.jp/n-st/)」にコメンテーターとして出演します。
 * 1月5日（火）に関西テレビ「[newsランナー](https://www.ktv.jp/runner/)」にコメンテーターとして出演します。
-* 12月28日（金）に公開された『[月刊 先端教育　2月号](https://www.sentankyo.jp/archives/202702)』に「[「クリエイティブファースト」へ　AIで浮いた力を価値創造に注ぐ](https://www.sentankyo.jp/articles/66270281-a813-42cc-9dc3-78ae491c4fd0)」が掲載されました。1月8日まで期間限定で閲覧可能（無料）です！
+* 12月30日（水）に今年を振り返る記事「[2026年の活動報告](https://note.com/yagena/n/n7bca1fe0cfa8)」をnoteに投稿しました。本年も大変お世話になりました。2027年もどうぞよろしくお願いいたしますm(_ _)m 
+* 12月28日（月）に公開された『[月刊 先端教育　2月号](https://www.sentankyo.jp/archives/202702)』に「[「クリエイティブファースト」へ　AIで浮いた力を価値創造に注ぐ](https://www.sentankyo.jp/articles/66270281-a813-42cc-9dc3-78ae491c4fd0)」が掲載されました。1月8日まで期間限定で閲覧可能（無料）です！
 * 12月28日（月）発売の『[第三文明](https://daisanbunmei.co.jp/3rd/)　2月号』に、三浦瑠麗さん、西田亮介さんとの鼎談記事「2027新春鼎談　変動の時代、日本の針路を問う」が掲載されます。
   * YouTubeで収録の一部を紹介する[動画](https://www.youtube.com/watch?v=Vf9XIulPI3w)も公開されました。
 * 12月25日（金）発売の『[プレジデント 1/15号](https://presidentstore.jp/category/MAGAZINE01/012702.html)』に西田亮介さんとの対談記事【日本ってどうなんですか会議 】（第28回）が掲載されます。テーマは「投票1位が総長にならない東大の不思議… 国の“顔色”をうかがう国立大学の危うさ」です。
